@@ -1,3 +1,19 @@
+**R/Rstudio다운로드**
+
+![1](https://user-images.githubusercontent.com/113001207/191039573-02fd65ff-8f9e-470d-a5c6-7d66b26924d7.PNG)
+
+**코드 로딩**
+
+![image](https://user-images.githubusercontent.com/113001207/191039839-9d6866ab-5d0c-46d6-b6e8-2777de10b6bf.png)
+
+**패키치 설치**
+
+![image](https://user-images.githubusercontent.com/113001207/191040238-3897f369-b8d1-4d22-8353-6aa6f2119587.png)
+
+**csv/shape불러오기**
+
+![image](https://user-images.githubusercontent.com/113001207/191040856-c8f9f119-75ca-4184-8318-1c3e71e4c607.png)
+
 **SHP파일 열기!**
 
 ![image](https://user-images.githubusercontent.com/113001207/191033930-e6d32802-72a1-46e7-abf2-0518f7b9aac7.png)
