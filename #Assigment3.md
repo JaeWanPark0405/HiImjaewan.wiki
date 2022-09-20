@@ -31,6 +31,7 @@
 ![image](https://user-images.githubusercontent.com/113001207/191035403-4d22d936-e546-48dd-8ec0-6c898d095848.png)
 
 **최종 정리 코드(필요한 부분만 남기고 나머지는 모두 삭제)**
+
 ![image](https://user-images.githubusercontent.com/113001207/191035757-6f6ae836-94fb-4632-b4bf-a3ac507f1353.png)
 ![image](https://user-images.githubusercontent.com/113001207/191035867-987b6cb6-414d-4261-a8ed-ad32bd78691f.png)
 
