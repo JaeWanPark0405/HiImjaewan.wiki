@@ -10,6 +10,7 @@ d7394abd-b936-40be-a159-26e33e69e3a6.PNG)
 ![3](https://user-images.githubusercontent.com/113001207/198930307-5eeddc2d-a23d-406c-8274-b108adc0ff3b.PNG)
 
 **3. DB관리자**
+
 ![4](https://user-images.githubusercontent.com/113001207/198930308-ee5e0ae7-b623-47bc-9987-df6770a1e9fe.PNG)
 
 **4. 결합**
@@ -27,6 +28,7 @@ d7394abd-b936-40be-a159-26e33e69e3a6.PNG)
 
 **7. 최종**
 
-![9](https://user-images.githubusercontent.com/113001207/198930325-a9a7d436-8
+![9](https://user-images.githubusercontent.com/113001207/198930325-a9a7d436-8d0a-4c12-b8d5-a27960d20e0c.PNG)
+
 ![10](https://user-images.githubusercontent.com/113001207/198930330-cd3d5905-8e49-4a17-8774-7615e31f72e6.PNG)
 d0a-4c12-b8d5-a27960d20e0c.PNG)
