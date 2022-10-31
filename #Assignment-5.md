@@ -4,8 +4,7 @@
 
 **2.레이어 재투영**
 
-![2](https://user-images.githubusercontent.com/113001207/198930305-
-d7394abd-b936-40be-a159-26e33e69e3a6.PNG)
+![2](https://user-images.githubusercontent.com/113001207/198930305-d7394abd-b936-40be-a159-26e33e69e3a6.PNG)
 
 ![3](https://user-images.githubusercontent.com/113001207/198930307-5eeddc2d-a23d-406c-8274-b108adc0ff3b.PNG)
 
